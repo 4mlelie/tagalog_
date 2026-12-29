@@ -1,0 +1,60 @@
+{
+"speakers":{
+"amelie":{"name":"Amelie","img":"👩🏼"},
+"juan":{"name":"Juan","img":"🧑🏽"},
+"tita":{"name":"Tita","img":"👩🏽"},
+"tito":{"name":"Tito","img":"👨🏽"},
+"lola":{"name":"Lola","img":"👵🏽"}
+},
+"scenes":[
+{"id":"pagdating","title":"Sa bahay ni Tita","de":"Ankunft bei Tita","img":"🏠🚪","introduces":["kumusta-ka","tita","kumusta-po-kayo","okay-lang-po","pasok-ka","salamat-po"],"lines":[
+{"who":"tita","tl":"Uy, Amelie! Kumusta ka?","de":"Hey, Amelie! Wie geht’s dir?","img":"👋😊","verified":false},
+{"who":"amelie","tl":"Okay lang po! Kumusta po kayo, Tita?","de":"Alles gut! Wie geht es Ihnen, Tita?","img":"👌🙂","verified":false},
+{"who":"tita","tl":"Okay naman! Pasok ka!","de":"Ganz gut! Komm rein!","img":"🚪🏠","verified":false},
+{"who":"amelie","tl":"Salamat po, Tita!","de":"Danke, Tita!","img":"🙏😊","verified":false}]},
+{"id":"kainan","title":"Kain na!","de":"Das Essen ist fertig","img":"🍽️🍚","introduces":["kain-na-tayo","opo","gutom-na-po-ako","kanin","kuha-ka-lang","sige-po"],"lines":[
+{"who":"tita","tl":"Kain na tayo! Gutom ka na ba?","de":"Essen wir! Hast du schon Hunger?","img":"🍽️👨‍👩‍👧","verified":false},
+{"who":"amelie","tl":"Opo, gutom na po ako!","de":"Ja, ich habe schon Hunger!","img":"🤤🍽️","verified":false},
+{"who":"tito","tl":"Eto, kanin. Kuha ka lang!","de":"Hier, Reis. Nimm dir einfach!","img":"👉🍚","verified":false},
+{"who":"amelie","tl":"Sige po, salamat po!","de":"Gern, danke!","img":"👍🙂","verified":false}]},
+{"id":"sarap","title":"Ang sarap!","de":"Das Essen loben","img":"😋🍗","introduces":["ano-po-to","ang-sarap-po","talaga","adobo","favorite-ko-po-to","kain-ka-pa"],"lines":[
+{"who":"amelie","tl":"Ano po 'to? Ang sarap po!","de":"Was ist das? So lecker!","img":"😋🍲","verified":false},
+{"who":"tita","tl":"Talaga? Adobo 'yan.","de":"Echt? Das ist Adobo.","img":"🍗🧄","verified":false},
+{"who":"amelie","tl":"Wow! Favorite ko po 'to!","de":"Wow! Das ist mein Lieblingsessen!","img":"❤️🍗","verified":false},
+{"who":"tita","tl":"Salamat! Kain ka pa!","de":"Danke! Iss noch mehr!","img":"🍽️➕","verified":false}]},
+{"id":"busog","title":"Gusto mo pa?","de":"Nachschlag – oder schon satt?","img":"🍚➕","introduces":["gusto-mo-pa","pwede-pa-po","konti-lang-po","oo-naman","tubig","busog-na-po-ako"],"lines":[
+{"who":"tita","tl":"Kain ka pa! Gusto mo pa?","de":"Iss noch mehr! Möchtest du noch?","img":"🍚➕❓","verified":false},
+{"who":"amelie","tl":"Pwede pa po? Konti lang po!","de":"Darf ich noch? Nur ein bisschen!","img":"🥺🤏","verified":false},
+{"who":"tita","tl":"Oo naman! Eto, tubig.","de":"Na klar! Hier, Wasser.","img":"👉💧🥤","verified":false},
+{"who":"amelie","tl":"Salamat po! Busog na po ako.","de":"Danke! Ich bin schon satt.","img":"😌🍽️","verified":false}]},
+{"id":"uwian","title":"Uwi na kami","de":"Verabschiedung","img":"👋🚗","introduces":["uwi-na-kami","salamat-po-sa-dinner","tito","ingat-kayo","balik-kayo","ingat-po-kayo","bye-po"],"lines":[
+{"who":"juan","tl":"Ma, uwi na kami.","de":"Mama, wir gehen jetzt heim.","img":"🚶🏽‍♂️🚶‍♀️🏠","verified":false},
+{"who":"amelie","tl":"Salamat po sa dinner, Tita, Tito!","de":"Danke fürs Abendessen, Tita, Tito!","img":"🙏🍽️","verified":false},
+{"who":"tita","tl":"Sige, ingat kayo! Balik kayo ha!","de":"Okay, passt auf euch auf! Kommt wieder, ja?","img":"🔁🏠💚","verified":false},
+{"who":"amelie","tl":"Opo! Ingat po kayo! Bye po!","de":"Ja! Passen Sie auf sich auf! Tschüss!","img":"👋😊","verified":false}]},
+{"id":"mano","title":"Si Lola","de":"Oma kennenlernen","img":"👵🏽💛","introduces":["lola","sino-siya","ako-po-si","mano-po","ang-bait","iha"],"lines":[
+{"who":"lola","tl":"Uy, sino siya?","de":"Oh, wer ist sie?","img":"👤❓","verified":false},
+{"who":"amelie","tl":"Ako po si Amelie. Mano po, Lola!","de":"Ich bin Amelie. Mano po, Oma!","img":"assets/img/mano.svg","verified":false},
+{"who":"lola","tl":"Ang bait naman! God bless you, iha.","de":"Wie lieb! Gott segne dich, Liebes.","img":"😇💛","verified":false},
+{"who":"amelie","tl":"Salamat po, Lola!","de":"Danke, Oma!","img":"🙏😊","verified":false}]},
+{"id":"taga-saan","title":"Taga-saan ka?","de":"Small Talk: Woher kommst du?","img":"🌍💬","introduces":["taga-saan-ka","taga-vienna-po-ako","di-ba","ang-init","malamig-po-dito"],"lines":[
+{"who":"tito","tl":"Taga-saan ka, Amelie?","de":"Woher kommst du, Amelie?","img":"🌍❓","verified":false},
+{"who":"amelie","tl":"Taga-Vienna po ako, sa Austria.","de":"Ich komme aus Wien, in Österreich.","img":"🎡🇦🇹","verified":false},
+{"who":"tito","tl":"Malamig diyan, 'di ba? Dito, ang init!","de":"Dort ist es kalt, oder? Hier ist es so heiß!","img":"🥵☀️","verified":false},
+{"who":"amelie","tl":"Opo, malamig po dito!","de":"Ja, hier ist es kalt!","img":"🥶❄️","verified":false}]},
+{"id":"video-call","title":"Video call","de":"Videocall mit schlechtem Empfang","img":"📱👩🏽","introduces":["naririnig-niyo-po-ba-ako","ha","ang-hina-ng-signal","sorry-po","wait-lang-po","ayan"],"lines":[
+{"who":"amelie","tl":"Hello po, Tita! Naririnig niyo po ba ako?","de":"Hallo, Tita! Können Sie mich hören?","img":"📱👂","verified":false},
+{"who":"tita","tl":"Ha? Ang hina ng signal!","de":"Hä? Der Empfang ist so schwach!","img":"🤨📶📉","verified":false},
+{"who":"amelie","tl":"Sorry po! Wait lang po.","de":"Entschuldigung! Einen Moment bitte.","img":"✋⏳","verified":false},
+{"who":"tita","tl":"Ayan, okay na! Kumusta ka?","de":"Na also, jetzt geht’s! Wie geht’s dir?","img":"📶🎉","verified":false}]},
+{"id":"kwentuhan","title":"Si Juan sa phone","de":"Locker telefonieren mit Juan","img":"📱🧑🏽","introduces":["naririnig-mo-ba-ako","oo","anong-ginagawa-mo","wala-lang","ikaw","pagod-na-ako","masaya"],"lines":[
+{"who":"juan","tl":"Uy, naririnig mo ba ako?","de":"Hey, hörst du mich?","img":"📱👂","verified":false},
+{"who":"amelie","tl":"Oo! Anong ginagawa mo?","de":"Ja! Was machst du gerade?","img":"🤔💻❓","verified":false},
+{"who":"juan","tl":"Wala lang. Ikaw?","de":"Nichts Besonderes. Und du?","img":"🤷🏽‍♂️","verified":false},
+{"who":"amelie","tl":"Pagod na ako, pero masaya!","de":"Ich bin schon müde, aber glücklich!","img":"😴😄","verified":false}]},
+{"id":"tulong","title":"Tulungan ko po kayo","de":"Beim Abwasch helfen","img":"🧽🍽️","introduces":["tulungan-ko-po-kayo","naku","huwag-na","upo-ka-lang","sige-na-po"],"lines":[
+{"who":"amelie","tl":"Tita, tulungan ko po kayo!","de":"Tita, ich helfe Ihnen!","img":"🙋‍♀️🧽","verified":false},
+{"who":"tita","tl":"Naku, huwag na! Upo ka lang.","de":"Ach, lass nur! Bleib ruhig sitzen.","img":"🙅🏽‍♀️🪑","verified":false},
+{"who":"amelie","tl":"Sige na po, okay lang po!","de":"Ach bitte, das macht mir nichts!","img":"🥺🙏","verified":false},
+{"who":"tita","tl":"Ang bait mo naman! Salamat, iha.","de":"Du bist so lieb! Danke, Liebes.","img":"😇💛","verified":false}]}
+]}

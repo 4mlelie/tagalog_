@@ -1,0 +1,23 @@
+[
+{"id":"po-pa","focus":"o / a","a":{"tl":"po","de":"Höflichkeitswort"},"b":{"tl":"pa","de":"noch"},"needsRecording":false,"verified":false},
+{"id":"ulan-ulang","focus":"n / ng","a":{"tl":"ulan","de":"Regen"},"b":{"tl":"ulang","de":"Flussgarnele"},"needsRecording":false,"verified":false},
+{"id":"sana-sanga","focus":"n / ng","a":{"tl":"sana","de":"hoffentlich"},"b":{"tl":"sanga","de":"Ast"},"needsRecording":false,"verified":false},
+{"id":"nayon-ngayon","focus":"n / ng","a":{"tl":"nayon","de":"Dorf"},"b":{"tl":"ngayon","de":"jetzt, heute"},"needsRecording":false,"verified":false},
+{"id":"basa-baso","focus":"a / o","a":{"tl":"basa","de":"lesen / nass"},"b":{"tl":"baso","de":"Trinkglas"},"needsRecording":false,"verified":false},
+{"id":"bala-bola","focus":"a / o","a":{"tl":"bala","de":"Kugel (Munition)"},"b":{"tl":"bola","de":"Ball"},"needsRecording":false,"verified":false},
+{"id":"mesa-misa","focus":"e / i","a":{"tl":"mesa","de":"Tisch"},"b":{"tl":"misa","de":"Messe (Kirche)"},"needsRecording":false,"verified":false},
+{"id":"tela-tila","focus":"e / i","a":{"tl":"tela","de":"Stoff"},"b":{"tl":"tila","de":"anscheinend"},"needsRecording":false,"verified":false},
+{"id":"tasa-tisa","focus":"a / i","a":{"tl":"tasa","de":"Tasse"},"b":{"tl":"tisa","de":"Kreide"},"needsRecording":false,"verified":false},
+{"id":"kami-kama","focus":"i / a","a":{"tl":"kami","de":"wir (ohne dich)"},"b":{"tl":"kama","de":"Bett"},"needsRecording":false,"verified":false},
+{"id":"kanin-kainin","focus":"a / ai","a":{"tl":"kanin","de":"Reis (gekocht)"},"b":{"tl":"kainin","de":"essen (etwas aufessen)"},"needsRecording":false,"verified":false},
+{"id":"sabaw-sabay","focus":"aw / ay","a":{"tl":"sabaw","de":"Suppe, Brühe"},"b":{"tl":"sabay","de":"gemeinsam, gleichzeitig"},"needsRecording":false,"verified":false},
+{"id":"basa-basa2","focus":"Betonung + Stopplaut","a":{"tl":"bása","de":"lesen"},"b":{"tl":"basâ","de":"nass"},"needsRecording":true,"verified":false},
+{"id":"baka-baka2","focus":"Betonung + Stopplaut","a":{"tl":"báka","de":"Rind"},"b":{"tl":"bakâ","de":"vielleicht"},"needsRecording":true,"verified":false},
+{"id":"bata-bata2","focus":"Stopplaut am Ende","a":{"tl":"báta","de":"Bademantel"},"b":{"tl":"batà","de":"Kind"},"needsRecording":true,"verified":false},
+{"id":"galing-galing2","focus":"Betonung","a":{"tl":"gáling","de":"von … kommend"},"b":{"tl":"galíng","de":"Können, Talent"},"needsRecording":true,"verified":false},
+{"id":"bukas-bukas2","focus":"Betonung","a":{"tl":"búkas","de":"morgen"},"b":{"tl":"bukás","de":"offen"},"needsRecording":true,"verified":false},
+{"id":"aso-aso2","focus":"Betonung","a":{"tl":"áso","de":"Hund"},"b":{"tl":"asó","de":"Rauch"},"needsRecording":true,"verified":false},
+{"id":"tubo-tubo2","focus":"Betonung","a":{"tl":"túbo","de":"Rohr"},"b":{"tl":"tubó","de":"Zuckerrohr"},"needsRecording":true,"verified":false},
+{"id":"hapon-hapon2","focus":"Betonung","a":{"tl":"hápon","de":"Nachmittag"},"b":{"tl":"Hapón","de":"Japaner"},"needsRecording":true,"verified":false},
+{"id":"upo-upo2","focus":"Betonung + Stopplaut","a":{"tl":"úpo","de":"Flaschenkürbis"},"b":{"tl":"upô","de":"sitzen"},"needsRecording":true,"verified":false}
+]

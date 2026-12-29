@@ -1,0 +1,20 @@
+{
+"persons":[
+{"id":"tita","name":"Tita","img":"👩🏽","polite":true},
+{"id":"tito","name":"Tito","img":"👨🏽","polite":true},
+{"id":"lola","name":"Lola","img":"👵🏽","polite":true},
+{"id":"juan","name":"Juan","img":"🧑🏽","polite":false},
+{"id":"bea","name":"Bea, friend mo","img":"👱🏽‍♀️","polite":false}
+],
+"drills":[
+{"id":"r-kumusta","item":"kumusta-po-kayo","img":"👋❓","polite":{"tl":"Kumusta po kayo?","de":"Wie geht es Ihnen?"},"casual":{"tl":"Kumusta ka?","de":"Wie geht’s dir?"},"verified":false},
+{"id":"r-opo","item":"opo","img":"✅","polite":{"tl":"Opo","de":"Ja (höflich)"},"casual":{"tl":"Oo","de":"Ja (locker)"},"verified":false},
+{"id":"r-salamat","item":"salamat-po","img":"🙏","polite":{"tl":"Salamat po","de":"Danke (höflich)"},"casual":{"tl":"Salamat","de":"Danke (locker)"},"verified":false},
+{"id":"r-sige","item":"sige-po","img":"👍","polite":{"tl":"Sige po","de":"Okay (höflich)"},"casual":{"tl":"Sige","de":"Okay (locker)"},"verified":false},
+{"id":"r-ingat","item":"ingat-po-kayo","img":"👋💚","polite":{"tl":"Ingat po kayo","de":"Passen Sie auf sich auf"},"casual":{"tl":"Ingat ka","de":"Pass auf dich auf"},"verified":false},
+{"id":"r-ano","item":"ano-po-to","img":"👉🍲❓","polite":{"tl":"Ano po 'to?","de":"Was ist das? (höflich)"},"casual":{"tl":"Ano 'to?","de":"Was ist das? (locker)"},"verified":false},
+{"id":"r-kain","item":"kain-na-tayo","img":"🍽️","polite":{"tl":"Kain na po tayo!","de":"Essen wir! (höflich)"},"casual":{"tl":"Kain na tayo!","de":"Essen wir! (locker)"},"verified":false},
+{"id":"r-tubig","item":"tubig","img":"💧❓","polite":{"tl":"Gusto niyo po ba ng tubig?","de":"Möchten Sie Wasser?"},"casual":{"tl":"Gusto mo ba ng tubig?","de":"Möchtest du Wasser?"},"verified":false},
+{"id":"r-naririnig","item":"naririnig-niyo-po-ba-ako","img":"📱👂","polite":{"tl":"Naririnig niyo po ba ako?","de":"Können Sie mich hören?"},"casual":{"tl":"Naririnig mo ba ako?","de":"Hörst du mich?"},"verified":false},
+{"id":"r-wait","item":"wait-lang-po","img":"✋⏳","polite":{"tl":"Wait lang po","de":"Einen Moment bitte (höflich)"},"casual":{"tl":"Wait lang","de":"Moment (locker)"},"verified":false}
+]}
